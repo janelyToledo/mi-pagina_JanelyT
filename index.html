@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Lurvin Janely Ramos Toledo">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi programa de clase 2025</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">MI PROGRAMA DE CLASE 2025</h1>
+            <nav>
+                <ul>
+                    <li><a href="#somos">¿Quiénes somos?</a></li>
+                    <li><a href="#nuestros-programas">Nuestros programas</a></li>
+                    <li><a href="#contactanos">Contáctanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== CARRUSEL ===== -->
+    <div id="carouselHeader" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="4000">
+                <img src="media/carrusel3.jpeg" class="d-block w-100" alt="Estudiantes programando">
+                <div id="hero" class="text-center position-absolute top-50 start-50 translate-middle text-white">
+                    <h2>Aprendé a Programar <br>con los Mejores</h2>
+                    <button class="btn btn-primary mt-3">¡Aplicá Ya!</button>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="media/carrusel2.jpg" class="d-block w-100" alt="Clases prácticas">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Clases Prácticas</h5>
+                    <p>Aprendé con proyectos reales guiados por expertos.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="media/carrusel1.png" class="d-block w-100" alt="Ambiente universitario">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Ambiente Universitario</h5>
+                    <p>Desarrollá tus habilidades junto a tus compañeros.</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselHeader" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselHeader" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <!-- ===== SECCIÓN SOMOS ===== -->
+    <section id="somos">
+        <div class="container">
+            <div class="img-container">
+                <img src="media/imagen2.jpg" alt="Estudiantes aprendiendo programación web">
+            </div>
+            <div class="texto">
+                <h2>PROGRAMACIÓN WEB EN <span class="UTH">UTH</span></h2>
+                <p>
+                    La programación web es la disciplina encargada de crear y desarrollar aplicaciones o sitios web
+                    que se ejecutan en navegadores y servidores. Combina lenguajes de frontend, como HTML, CSS y JavaScript,
+                    que definen la estructura, el estilo y la interactividad de las páginas, con lenguajes de backend, como PHP, 
+                    Python o Node.js, que manejan la lógica del servidor, bases de datos y procesamiento de información.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECCIÓN PROGRAMAS ===== -->
+    <section id="nuestros-programas">
+        <div class="container">
+            <h2>Nuestros Programas</h2>
+            <div class="programas">
+                <div class="carta">
+                    <h3>Programador Front-end</h3>
+                    <p>Aprendé a construir interfaces web dinámicas y modernas con HTML, CSS y JavaScript.</p>
+                    <button>+ Info</button>
+                </div>
+                <div class="carta">
+                    <h3>Programador Full-Stack</h3>
+                    <p>Domina tanto el frontend como el backend para desarrollar aplicaciones web completas.</p>
+                    <button>+ Info</button>
+                </div>
+                <div class="carta">
+                    <h3>Programador Python</h3>
+                    <p>Conocé uno de los lenguajes más poderosos y versátiles para el desarrollo web y científico.</p>
+                    <button>+ Info</button>
+                </div>  
+            </div>
+        </div>
+    </section>
+
+    <section id="formulario-section" class="container mt-5 mb-5">
+  <div class="row justify-content-center">
+    
+    <div class="col-12 col-md-8 col-lg-6 formulario-card-box">
+        
+      <h1 class="text-center mt-3">Contactanos</h1>
+
+      <form class="p-4">
+        
+        <div class="mb-3 text-center">
+          <label for="exampleFormControlInput1" class="form-label">Correo eléctronico</label>
+          <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+        </div>
+        
+        <div class="mb-3 text-center">
+          <label for="exampleFormControlTextarea1" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+        </div>
+        
+        <div class="mb-3 text-center">
+          <button type="button" class="btn btn-primary" style="background-color: #9c27b0; border-color: #9c27b0;">
+            Enviar mensaje
+          </button>
+        </div>
+        
+      </form>
+      
+      
+    </div>
+  </div>
+</section>
+
+<footer>
+  Desarrollado por Janely Toledo
+</footer>
+
+
+    <!-- ===== BOOTSTRAP JS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
